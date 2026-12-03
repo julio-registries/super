@@ -3,3 +3,8 @@
 	url = https://github.com/julio-registries/aomic.git
 	datalad-id = 8c0d3117-18a2-4e89-ba7e-d9cc23a4706d
 	datalad-url = https://github.com/julio-registries/aomic.git
+[submodule "hcp"]
+	path = hcp
+	url = https://github.com/julio-registries/hcp.git
+	datalad-id = 5e890fe3-582a-415f-8301-a0ec0778474f
+	datalad-url = https://github.com/julio-registries/hcp.git
