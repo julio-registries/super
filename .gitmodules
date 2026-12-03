@@ -13,3 +13,8 @@
 	url = https://github.com/julio-registries/hcp_nda.git
 	datalad-id = c0a27fc7-305c-4dce-b1cb-8d74b3dbb25e
 	datalad-url = https://github.com/julio-registries/hcp_nda.git
+[submodule "euaims"]
+	path = euaims
+	url = https://github.com/julio-registries/euaims.git
+	datalad-id = 5f291c72-a3be-432c-8907-30a9f67fda9e
+	datalad-url = https://github.com/julio-registries/euaims.git
