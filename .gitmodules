@@ -8,3 +8,8 @@
 	url = https://github.com/julio-registries/hcp.git
 	datalad-id = 5e890fe3-582a-415f-8301-a0ec0778474f
 	datalad-url = https://github.com/julio-registries/hcp.git
+[submodule "hcp_nda"]
+	path = hcp_nda
+	url = https://github.com/julio-registries/hcp_nda.git
+	datalad-id = c0a27fc7-305c-4dce-b1cb-8d74b3dbb25e
+	datalad-url = https://github.com/julio-registries/hcp_nda.git
