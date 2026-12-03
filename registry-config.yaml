@@ -1,7 +1,7 @@
 # The title and description of the registry, shown in its site
 registry:
-  title: Feature registry
-  description: Features computed with junifer
+  title: super
+  description: Features computed with junifer by the Applied ML group, from all the julio registries of the group
 
 # The families of the values of the parameters of the markers (e.g., of the
 # parcellations), to filter the features by family and by variant (e.g., the
