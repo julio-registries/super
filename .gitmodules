@@ -1,0 +1,5 @@
+[submodule "aomic"]
+	path = aomic
+	url = https://github.com/julio-registries/aomic.git
+	datalad-id = 8c0d3117-18a2-4e89-ba7e-d9cc23a4706d
+	datalad-url = https://github.com/julio-registries/aomic.git
